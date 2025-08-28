@@ -1,0 +1,35 @@
+<div class="chat-popup">
+    <div class="chat-arrow"></div>
+  <div class="chat-header">
+    <span>💬 Support Team</span>
+    <button class="close-btn" (click)="close()">✖</button>
+  </div>
+
+  <div class="chat-body">
+    <!-- Support Persons List -->
+    <div class="support-list">
+      <div class="support-person" *ngFor="let person of supportTeam">
+        <span class="person-name">{{ person.name }}</span>
+        <div class="icons">
+          <img 
+            src="assets/icons/outlook.png" 
+            alt="Outlook" 
+            (click)="openLink(person.outlook)"
+            title="Chat via Outlook" />
+
+          <img 
+            src="assets/icons/teams.png" 
+            alt="Teams" 
+            (click)="openLink(person.teams)"
+            title="Chat via Microsoft Teams" />
+        </div>
+      </div>
+    </div>
+
+    <!-- Optional: Welcome note -->
+    <p class="welcome-msg">Click an option above to connect!</p>
+  </div>
+
+
+  
+</div>

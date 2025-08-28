@@ -1,0 +1,146 @@
+.chat-popup {
+  position: absolute;
+  bottom: 60px; /* sits above the Support Chat button */
+  right: 20px;  /* adjust to match button position */
+  width: 280px;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  z-index: 1000;
+  overflow: hidden;
+  font-family: Arial, sans-serif;
+  animation: fadeIn 0.25s ease-in-out;
+}
+
+/* Header */
+.chat-header {
+  background: #1976d2;
+  color: #fff;
+  padding: 10px;
+  font-size: 1rem;
+  font-weight: 600;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.close-btn {
+  background: transparent;
+  border: none;
+  color: #fff;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+/* Body */
+.chat-body {
+  padding: 10px;
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+/* Footer */
+.chat-footer {
+  display: flex;
+  border-top: 1px solid #ddd;
+}
+
+.chat-footer input {
+  flex: 1;
+  padding: 8px;
+  border: none;
+  outline: none;
+}
+
+.chat-footer button {
+  background: #1976d2;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+.chat-footer button:hover {
+  background: #125aa0;
+}
+
+/* Small fade-in effect */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Tooltip arrow pointing at button */
+.chat-popup::after {
+  content: "";
+  position: absolute;
+  bottom: -10px;
+  right: 40px; /* adjust so arrow points at Support Chat button */
+  border-width: 10px;
+  border-style: solid;
+  border-color: #fff transparent transparent transparent;
+  filter: drop-shadow(0 -1px 1px rgba(0,0,0,0.1));
+}
+
+/* one-line row for each person */
+.support-person {
+  display: flex;
+  align-items: center;           /* vertical centering */
+  justify-content: space-between;/* name left, icons right */
+  gap: 12px;                     /* small breathing room */
+  white-space: nowrap;           /* keep on one line */
+}
+
+/* name takes remaining space, truncates if long */
+.person-name {
+  flex: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  min-width: 0;                  /* needed for ellipsis in flex */
+}
+
+/* icons inline, centered */
+.icons {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* tidy icon size + alignment */
+.icons img {
+  width: 22px;
+  height: 22px;
+  display: block;                /* removes baseline gap */
+}
+
+.chat-popup {
+  position: absolute;
+  top: 60px; /* distance below the support button */
+  right: 20px; /* adjust based on button alignment */
+  width: 260px;
+  height: auto;
+  max-height: 300px;
+  background: white;
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  z-index: 1000;
+  overflow-y: auto;
+  padding: 10px;
+}
+
+/* Arrow pointing UP (at the top of popup) */
+.chat-arrow {
+  position: absolute;
+  top: -10px;   /* arrow sits above the popup */
+  right: 40px;  /* adjust to align with button */
+  width: 0;
+  height: 0;
+  border-left: 10px solid transparent;
+  border-right: 10px solid transparent;
+  border-bottom: 10px solid white; /* arrow pointing up */
+  filter: drop-shadow(0px -2px 2px rgba(0,0,0,0.2));
+}
+

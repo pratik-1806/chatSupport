@@ -1,0 +1,14 @@
+<header class="app-header">
+  <h1>🚀 My Angular App</h1>
+  <nav>
+    <a routerLink="/">Home</a>
+    <a routerLink="/about">About</a>
+    <a routerLink="/contact">Contact</a>
+    <button class="chat-btn" (click)="openChat()">
+      💬 Chat Support
+    </button>
+  </nav>
+</header>
+
+<!-- Chat Popup -->
+<app-chat-popup *ngIf="isChatOpen" (closePopup)="closeChat()"></app-chat-popup>

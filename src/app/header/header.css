@@ -1,0 +1,85 @@
+/* ===== Header Container ===== */
+.app-header {
+  background: linear-gradient(90deg, #1976d2, #42a5f5);
+  color: white;
+  padding: 0.8rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  border-bottom-left-radius: 14px;
+  border-bottom-right-radius: 14px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+/* ===== Logo / Title ===== */
+.app-header h1 {
+  margin: 0;
+  font-size: 1.6rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* ===== Navigation Links ===== */
+.app-header nav {
+  display: flex;
+  align-items: center;
+}
+
+.app-header nav a {
+  color: white;
+  margin: 0 1rem;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 1rem;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.app-header nav a::after {
+  content: "";
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 0%;
+  height: 2px;
+  background: white;
+  transition: width 0.3s ease;
+}
+
+.app-header nav a:hover {
+  color: #f0f0f0;
+}
+
+.app-header nav a:hover::after {
+  width: 100%;
+}
+
+/* ===== Chat Support Button ===== */
+.chat-btn {
+  background: #ff7043;
+  border: none;
+  color: white;
+  padding: 0.5rem 1.2rem;
+  margin-left: 1.5rem;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease;
+}
+
+.chat-btn:hover {
+  background: #f4511e;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+}
